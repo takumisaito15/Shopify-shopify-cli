@@ -66,12 +66,12 @@ module Node
             installed: "Installed Heroku CLI",
             authenticating: "Authenticating with Heroku…",
             authenticated: "{{v}} Authenticated with Heroku",
+            authenticated_with_account: "{{v}} Authenticated with Heroku as `%s`",
             deploying: "Deploying to Heroku…",
             deployed: "{{v}} Deployed to Heroku",
             git: {
               checking: "Checking git repo…",
               initialized: "Git repo initialized",
-              authenticated: "{{v}} Authenticated with Heroku as `%s`",
               what_branch: "What branch would you like to deploy?",
               branch_selected: "{{v}} Git branch `%s` selected for deploy",
             },
@@ -208,7 +208,7 @@ module Node
           HELP
 
           error: {
-            must_be_https: "HOST must be a HTTPS url.",
+            host_must_be_https: "HOST must be a HTTPS url.",
           },
 
           open_info: "{{*}} Press {{yellow: Control-T}} to open this project in {{green:%s}} ",
